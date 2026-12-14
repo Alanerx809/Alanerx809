@@ -1,6 +1,6 @@
 # Hi there, I'm Alan! 👋
 
-I'm a young, driven software developer with a strong focus on building efficient software and functional web applications. I enjoy solving complex problems, writing clean code, and constantly expanding my technical toolkit through hands-on projects.
+I'm a young, driven software developer (`@Alanerx809`) with a strong focus on building efficient software and functional web applications. I enjoy solving complex problems, writing clean code, and constantly expanding my technical toolkit through hands-on projects.
 
 ---
 
@@ -25,7 +25,14 @@ I'm a young, driven software developer with a strong focus on building efficient
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
 * **Software Development:** Object-Oriented Programming (OOP), algorithms, data structures, and performance-oriented coding in C++ and Python.
-* **Web Development:** Designing and building responsive websites, RESTful APIs, and full-stack web applications using Flask and core web technologies.
+* **Web Development:** Designing and building responsive websites, RESTful APIs, and web applications using Flask and core web technologies.
+
+---
+
+### 📊 GitHub Stats
+
+![Alan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Alanerx809&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Alanerx809&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -34,6 +41,7 @@ I'm a young, driven software developer with a strong focus on building efficient
 Feel free to reach out if you want to collaborate on a project, discuss tech, or just say hello!
 
 * **Email:** [alanx809@proton.me](mailto:alanx809@proton.me)
+* **GitHub:** [@Alanerx809](https://github.com/Alanerx809)
 
 ---
 *Thanks for stopping by! Feel free to check out my repositories below.* 👇
